@@ -30,3 +30,7 @@ Apply each practice within its scope. Follow the project's own release, compatib
 ## Security and evidence
 
 Use the YoungLion security review approach within authorized scope. Trace data across trust boundaries, check permissions, dependency provenance, logs and CI exposure. Use synthetic fixtures, redact sensitive data and report private findings privately. Separate verified impact from hypotheses. Record the affected path, conditions, minimal fix, regression check and remaining risk. Keep credentials and personal data out of examples.
+
+## Contributor checks
+
+For external contributions use a fork and feature/<short-desc> or fix/<short-desc>. Discuss large changes in an issue first. Match local docstrings, include behavioral examples and run pytest locally.
